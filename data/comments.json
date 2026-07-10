@@ -1,0 +1,20 @@
+{
+  "comments": [
+    {
+      "id": "c001",
+      "user": "AIKEN团队",
+      "content": "欢迎体验 AIKEN Demo！在这里留下你的想法和建议吧 👋",
+      "time": "2025-07-10T14:30:00Z",
+      "likes": 5,
+      "likedBy": [],
+      "replies": [
+        {
+          "id": "r001",
+          "user": "产品经理小李",
+          "content": "期待大家的反馈！",
+          "time": "2025-07-10T15:00:00Z"
+        }
+      ]
+    }
+  ]
+}
